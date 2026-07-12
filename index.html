@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reflect · Cards to break creative blocks</title>
+<meta name="description" content="Reflect is a modern deck of oblique prompts for iPhone, iPad, Mac, Apple Watch, and Apple TV. Short, unexpected cards that shift how you see a problem. Everything stays on your device.">
+<link rel="icon" href="assets/favicon-32.png">
+<style>
+  :root {
+    --bg: #08090c;
+    --surface: #14161b;
+    --text: #e8eaf0;
+    --muted: #868c9a;
+    --accent: #a5bced;        /* the cool spark */
+    --accent-glow: #d8e4ff;
+    --border: #22252e;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* A single cool point of light, the icon's spark extended into the page. */
+  body {
+    background:
+      radial-gradient(ellipse 80% 55% at 50% 7%,
+                      rgba(165, 188, 237, 0.12) 0%,
+                      rgba(165, 188, 237, 0.00) 60%),
+      var(--bg);
+    min-height: 100vh;
+  }
+
+  main { max-width: 720px; margin: 0 auto; padding: 4rem 1.5rem 3rem; }
+
+  .hero { text-align: center; padding: 2rem 0 3rem; }
+
+  .hero-icon {
+    display: inline-block;
+    width: 168px; height: 168px;
+    border-radius: 38px;
+    overflow: hidden;
+    margin-bottom: 2rem;
+    box-shadow: 0 0 60px rgba(165, 188, 237, 0.22), 0 8px 24px rgba(0, 0, 0, 0.55);
+  }
+  .hero-icon img { width: 100%; height: 100%; display: block; }
+
+  .wordmark { font-size: 2.75rem; font-weight: 500; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+  .tagline { font-style: italic; font-size: 1.15rem; color: var(--accent); letter-spacing: 0.01em; }
+
+  .lead {
+    font-size: 1.2rem; line-height: 1.55; text-align: center;
+    max-width: 37rem; margin: 0 auto 3.5rem; font-weight: 300;
+  }
+
+  .features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; margin: 3rem 0; }
+  @media (max-width: 540px) { .features { grid-template-columns: 1fr; } }
+
+  .feature { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 1.5rem 1.25rem; }
+  .feature h3 { font-size: 1.05rem; font-weight: 500; color: var(--accent); margin-bottom: 0.6rem; }
+  .feature p { font-size: 0.95rem; line-height: 1.55; margin: 0; font-weight: 300; }
+
+  .closing {
+    text-align: center; margin: 4rem 0 3rem; padding: 2.5rem 1rem;
+    border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+  }
+  .closing p { font-style: italic; font-size: 1.4rem; font-weight: 300; }
+
+  a { color: var(--accent); text-decoration: none; transition: color 0.15s ease; }
+  a:hover { color: var(--accent-glow); text-decoration: underline; }
+
+  footer {
+    margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border);
+    text-align: center; font-size: 0.9rem; color: var(--muted); line-height: 1.9;
+  }
+  footer a { color: var(--accent); }
+  footer .sep { color: var(--border); padding: 0 0.4rem; }
+</style>
+</head>
+<body>
+  <main>
+
+    <section class="hero">
+      <div class="hero-icon">
+        <img src="assets/reflect-icon-512.png" alt="Reflect app icon, a single cool point of light glowing on black.">
+      </div>
+      <h1 class="wordmark">Reflect</h1>
+      <p class="tagline">Cards to break creative blocks.</p>
+    </section>
+
+    <p class="lead">
+      Short, unexpected prompts that shift how you see a problem, rather than tell you what to do.
+      A modern deck in the spirit of Brian Eno and Peter Schmidt's Oblique Strategies.
+    </p>
+
+    <section class="features">
+
+      <div class="feature">
+        <h3>Oblique by design</h3>
+        <p>Each prompt is short and unexpected. It won't tell you what to do; it turns the problem sideways so you can see it fresh.</p>
+      </div>
+
+      <div class="feature">
+        <h3>A curated deck</h3>
+        <p>A hand-written library organized around twelve principles of lateral thinking. Tap for one card. Long-press to let them cycle.</p>
+      </div>
+
+      <div class="feature">
+        <h3>Fresh sparks, on-device</h3>
+        <p>On capable devices, Reflect writes new prompts with Apple's Foundation Models, right on your phone. Nothing leaves your device.</p>
+      </div>
+
+      <div class="feature">
+        <h3>Everywhere you work</h3>
+        <p>iPhone, iPad, Mac, Apple Watch, and Apple TV in a single download. Ambient text on the TV, a haptic tap on the wrist, a widget on the rest.</p>
+      </div>
+
+      <div class="feature">
+        <h3>Quiet and private</h3>
+        <p>No accounts, no subscription, no analytics, no servers. It works silently, with no network connection required.</p>
+      </div>
+
+      <div class="feature">
+        <h3>In celebration of an idea</h3>
+        <p>Oblique Strategies first appeared in 1975. Reflect is independent work made in celebration of that idea.</p>
+      </div>
+
+    </section>
+
+    <div class="closing">
+      <p>It won't tell you what to do.</p>
+    </div>
+
+    <footer>
+      <a href="https://apps.apple.com/us/app/reflect-creative-sparks/id6745411935">App Store</a><span class="sep">·</span><a href="privacy.html">Privacy</a><span class="sep">·</span><a href="support.html">Support</a><span class="sep">·</span><a href="https://github.com/markfriedlander/reflect">Source</a><span class="sep">·</span><a href="index.html">Home</a><span class="sep">·</span>© 2026 <a href="https://markfriedlander.github.io/">Mark Friedlander</a>
+    </footer>
+
+  </main>
+</body>
+</html>
