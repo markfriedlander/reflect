@@ -135,6 +135,13 @@ If you're forking for your own project, the parts most likely to be useful in is
 
 ---
 
+## Support
+
+[markfriedlander.github.io/reflect/support](https://markfriedlander.github.io/reflect/support.html)
+[appsbymarkf@gmail.com](mailto:appsbymarkf@gmail.com)
+
+---
+
 ## License
 
 MIT. See [LICENSE](LICENSE). Use whatever helps you ship something quiet.
