@@ -1,0 +1,18 @@
+{
+  "images" : [
+    {
+      "filename" : "Reflect TV 1280x768 Front.png",
+      "idiom" : "tv",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "Reflect TV 2560x1536 Front@2x.png",
+      "idiom" : "tv",
+      "scale" : "2x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

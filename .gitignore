@@ -1,0 +1,23 @@
+# Public on GitHub: the app's code and project, the website pages, README and LICENSE.
+# Everything else is private. Tools/leak_check.sh refuses a push that holds anything more.
+
+# Private, but saved: these live in Reflect-private, through Tools/docs.sh
+/.reflect-docs-git/
+/*.md
+!/README.md
+/Docs/
+/Tools/
+
+# Only on this Mac
+/.claude/
+.env*
+*.p8
+*.token
+*.mobileprovision
+
+# Xcode and macOS
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+.DS_Store
